@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Build against vLLM 0.36.0, whose image moves to CUDA 13.2 and CPython 3.14
+  (vLLM 0.35.0 and later). PyTorch stays 2.14.0. No source change; the
+  installer's ABI check refuses an artifact built for CUDA 13.0 / CPython 3.12.
 - Backport Dao-AILab/flash-attention#3101 to `headers/flash_fwd_kernel.h`: the
   split-KV kernel's K/V block steps and its `out_accum` / `lse_accum` offsets,
   and the combine kernel's per-split step and row offsets, are computed in
